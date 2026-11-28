@@ -1,10 +1,10 @@
 [package]
 name = "vki2cfile"
 authors = ["Vilota Pte Ltd <dev@vilota.ai>"]
-version = "1.0.0"
+version = "1.1.0"
 edition = "2021"
 publish = false
-description = "Read or write file from/to EEPROM of MK24C64 to/from filesystem."
+description = "Read or write file from/to EEPROM of MK24C64 or P24C64G to/from filesystem."
 
 [profile.release]
 lto = true
